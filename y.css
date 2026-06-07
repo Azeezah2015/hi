@@ -16,4 +16,62 @@ body{
     width: 100%;
     height: 100vh;
     overflow-x: hidden;
+    background: black;
+    color: white;
 }
+
+header{
+    margin-top: 20px;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding: 1 rem 9%;
+    background-color: transparent;
+    filter: drop-shadow(10px);
+    display: flex;
+    justify-content: space-between;
+     align-items: center;
+     z-index: 100;  
+}
+
+.logo{
+    font-size: 3rem;
+    color: #b74b4b;
+    font-weight: 800;
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+
+.logo:hover{
+    transform: scale(1.1);
+}
+
+nav a{
+    font-size: 1.8rem;
+    color: aliceblue;
+    margin-left: 4rem;
+    font-weight: 500;
+    transition: 0.3s ease;
+    border-bottom:3px solid transparent ;
+}
+
+nav a:hover,
+nav a.action{
+  color: palevioletred;
+  border-bottom: 3px solid palevioletred;
+}
+
+@media(max-width:995px){
+    nav{
+    position: absolute;
+    top: 100%;
+    right: 0;
+    width: 40;
+    border-left: 3px solid pink;
+    border-bottom:left radius 2rem;
+    padding: 1rem solid;
+    background-color: #161616;
+}
+}
+
